@@ -1,0 +1,58 @@
+export const TOPICS = [
+  'Lytx / Company',
+  'Telematics & Fleet',
+  'Edge AI / DriveCam',
+  'Safety-Critical Eng',
+  'HW + FW + Mobile + Cloud',
+  'Program Management',
+  'System Design',
+  'AI / Context Engineering',
+  'Cross-Functional',
+  'Behavioral / STAR',
+  'Lytx Scenarios',
+  'Global Delivery',
+  'Staff-Level Frameworks',
+  'Questions to Ask',
+  'Negotiation & Offer',
+] as const;
+
+export type Topic = (typeof TOPICS)[number];
+
+export type Difficulty = 'core' | 'stretch';
+
+export type PromptType =
+  | 'definition'
+  | 'compare'
+  | 'star'
+  | 'question'
+  | 'concept';
+
+export type Card = {
+  id: string;
+  topic: Topic;
+  front: string;
+  back: string;
+  sourceSection?: string;
+  difficulty: Difficulty;
+  tags: string[];
+  promptType: PromptType;
+};
+
+export type Rating = 'again' | 'hard' | 'good' | 'easy';
+
+export type CardProgress = {
+  ease: number;
+  intervalDays: number;
+  dueAt: number | null;
+  reviewCount: number;
+  lastReviewedAt: number | null;
+  lapses: number;
+};
+
+export type ProgressMap = Record<string, CardProgress>;
+
+export const MODES = ['due', 'cram', 'drill', 'search'] as const;
+export type Mode = (typeof MODES)[number];
+
+export const ALL_TOPICS = '__all__' as const;
+export type TopicFilter = Topic | typeof ALL_TOPICS;

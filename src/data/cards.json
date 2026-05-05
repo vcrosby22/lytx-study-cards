@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "lytx-001",
+    "topic": "Lytx / Company",
+    "front": "What does Lytx do, and where is it ranked?",
+    "back": "#1 video telematics provider per ABI Research\nFounded 1998 (originally DriveCam), HQ in San Diego\nMission: protect a business's most valuable assets in motion — drivers, equipment, reputation\nServes commercial and government fleets globally",
+    "difficulty": "core",
+    "tags": ["Lytx", "company"],
+    "promptType": "definition"
+  },
+  {
+    "id": "lytx-002",
+    "topic": "Lytx / Company",
+    "front": "Lytx data moat — why does it matter strategically?",
+    "back": "311B+ miles of professionally reviewed driving data\n217K miles of video captured every 60 seconds\n575K driving events per day\nMV+AI (machine vision + AI) on DriveCam SF-Series cameras\nSensor fusion + human-in-the-loop labeling\nThe labeled-data moat is what's hard for competitors to replicate",
+    "difficulty": "core",
+    "tags": ["data moat", "MV+AI"],
+    "promptType": "concept"
+  },
+  {
+    "id": "lytx-003",
+    "topic": "Lytx / Company",
+    "front": "Name Lytx's main product lines.",
+    "back": "DriveCam — event recorder + in-cab camera\nLytxOne — all-in-one fleet management platform\nLytx Vision Platform — custom solutions / SDK for partners\nLytx Surfsight — cloud platform for strategic partners\nOpen APIs + integration network with insurance, OEMs, TSPs",
+    "difficulty": "core",
+    "tags": ["products", "DriveCam", "LytxOne"],
+    "promptType": "definition"
+  },
+  {
+    "id": "lytx-004",
+    "topic": "Lytx / Company",
+    "front": "What outcomes did Lytx report for 2024?",
+    "back": "$1.8B saved on claims\n$717M fuel savings\n$521M maintenance savings\nROI story is concrete — what fleets care about, not just compliance",
+    "difficulty": "core",
+    "tags": ["outcomes", "ROI"],
+    "promptType": "definition"
+  },
+  {
+    "id": "lytx-005",
+    "topic": "Lytx / Company",
+    "front": "What is the Lytx Sr. Staff TPM job DNA?",
+    "back": "Ambiguity to clarity; end-to-end program ownership\nNFRs: security, privacy, availability, latency, scalability, resiliency\nOperating cadences and exec reviews\nInfluence without authority across global teams (US, India, Israel, UK)\nModern SDLC + CI/CD; tools: Jira / Azure DevOps / Smartsheet / Confluence\nSAFe experience valued\n9+ years TPM, telematics preferred",
+    "difficulty": "core",
+    "tags": ["role", "JD"],
+    "promptType": "concept"
+  },
+  {
+    "id": "lytx-006",
+    "topic": "Lytx / Company",
+    "front": "Why Lytx? (90-second answer)",
+    "back": "Three reasons:\nMission: every program ladders up to drivers getting home safely — five years at Dexcom on Class II SaMD under FDA 510(k) trained me on safety-critical delivery\nTechnical surface area: edge ML on cameras, sensor fusion, cloud platform, OEM/insurance integrations — exactly the multi-team, multi-system complexity I love\nData moat moment: 311B miles is a foundation most companies dream of, and Vision Platform opens up a partner-ecosystem story I want to help shape",
+    "difficulty": "core",
+    "tags": ["why Lytx", "opening"],
+    "promptType": "star"
+  },
+  {
+    "id": "lytx-007",
+    "topic": "Lytx / Company",
+    "front": "What does the Sr. Staff TPM role require above Sr. TPM?",
+    "back": "Multi-quarter / multi-year program horizons (not just release-by-release)\nCross-org technical strategy — drives architectural alignment across teams\nTechnical RFC / vision document authorship\nMentors other TPMs; sets program standards\nPartners with engineering directors and VPs, not just managers\nInfluences org design, not just delivery\nOwns NFRs as first-class deliverables",
+    "difficulty": "core",
+    "tags": ["staff", "role"],
+    "promptType": "compare"
+  },
+  {
+    "id": "lytx-008",
+    "topic": "Lytx / Company",
+    "front": "Lytx competitive landscape — name 4 key players.",
+    "back": "Samsara — broad fleet management + IoT, public, $10B+ market cap\nMotive (formerly KeepTruckin) — fleet ops + AI dashcams, well-funded\nNetradyne — AI dashcam pure-play with Driveri\nGeotab — telematics platform leader, less video-forward\nLytx differentiator: the human-reviewed dataset + safety-program services layered on the tech",
+    "difficulty": "stretch",
+    "tags": ["competitive", "Samsara", "Motive"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "fleet-001",
+    "topic": "Telematics & Fleet",
+    "front": "What is video telematics, and how is it different from plain telematics?",
+    "back": "Telematics: GPS + vehicle data (speed, location, idle, fuel, diagnostics) sent from a black-box / OBD device to cloud\nVideo telematics: adds road-facing and/or driver-facing video synchronized with the vehicle data\nKey unlock: video lets coaches contextualize an event (was it a swerve to avoid debris, or distracted driving?)\nLytx's MV+AI runs detection on-device so only meaningful clips upload",
+    "difficulty": "core",
+    "tags": ["telematics", "video"],
+    "promptType": "compare"
+  },
+  {
+    "id": "fleet-002",
+    "topic": "Telematics & Fleet",
+    "front": "What is the FMCSA, and why does it matter to Lytx?",
+    "back": "Federal Motor Carrier Safety Administration\nPart of US DOT; regulates commercial motor vehicle safety\nSets Hours-of-Service (HOS), driver qualifications, vehicle inspections\nMandates ELD (Electronic Logging Device) for HOS recording\nFleets are graded on CSA scores; bad scores raise insurance + lose contracts\nLytx products integrate with HOS and provide CSA-relevant safety signals",
+    "difficulty": "core",
+    "tags": ["FMCSA", "regulatory"],
+    "promptType": "definition"
+  },
+  {
+    "id": "fleet-003",
+    "topic": "Telematics & Fleet",
+    "front": "What is CSA — and what are the BASIC categories?",
+    "back": "Compliance, Safety, Accountability — FMCSA's safety measurement system\nScores carriers on 7 BASICs (Behavior Analysis & Safety Improvement Categories):\n— Unsafe Driving\n— Hours-of-Service Compliance\n— Driver Fitness\n— Controlled Substances/Alcohol\n— Vehicle Maintenance\n— Hazardous Materials Compliance\n— Crash Indicator\nLytx coaching + telematics directly impact Unsafe Driving + HOS metrics",
+    "difficulty": "stretch",
+    "tags": ["CSA", "regulatory"],
+    "promptType": "definition"
+  },
+  {
+    "id": "fleet-004",
+    "topic": "Telematics & Fleet",
+    "front": "What is the ELD mandate?",
+    "back": "Electronic Logging Device — required for most commercial drivers since 2017\nReplaces paper logbooks for Hours-of-Service\nRecords engine on/off, miles driven, location, duty status\nMust be FMCSA-registered\nCreated a market for telematics consolidation — drivers want one device for ELD + safety + dispatch",
+    "difficulty": "stretch",
+    "tags": ["ELD", "HOS"],
+    "promptType": "definition"
+  },
+  {
+    "id": "fleet-005",
+    "topic": "Telematics & Fleet",
+    "front": "What are HOS rules in plain English?",
+    "back": "Hours-of-Service — limits how long commercial drivers can drive without rest\nProperty-carrying:\n— 11-hour driving limit after 10 consecutive hours off\n— 14-hour on-duty window\n— 30-min break required after 8 hours driving\n— 60/70-hour limit per 7/8 days\nViolations are CSA-impactful and fines stack fast\nFleet TPM products surface near-violation alerts so dispatchers can re-route",
+    "difficulty": "stretch",
+    "tags": ["HOS", "regulatory"],
+    "promptType": "definition"
+  },
+  {
+    "id": "fleet-006",
+    "topic": "Telematics & Fleet",
+    "front": "Who buys video telematics, and what are their jobs-to-be-done?",
+    "back": "Safety Director — reduce preventable collisions, lower CSA scores\nFleet Manager — uptime, fuel efficiency, dispatch optimization\nRisk / Insurance — premium reduction, post-incident exoneration\nOps — SLA / on-time performance\nDriver — fewer false flags, fairer coaching, faster exoneration when not at fault\nCFO — clear ROI on claims, fuel, maintenance",
+    "difficulty": "core",
+    "tags": ["personas", "JTBD"],
+    "promptType": "concept"
+  },
+  {
+    "id": "fleet-007",
+    "topic": "Telematics & Fleet",
+    "front": "What are the typical risky-driving events Lytx detects?",
+    "back": "Distracted driving (phone, eating, looking away)\nDrowsy / fatigued (eye closure, head nod)\nFollowing too close (forward-collision warning)\nSeat-belt non-compliance\nHard braking / hard acceleration / cornering\nSpeeding relative to limit or conditions\nLane drift / no signal\nCellphone use\nRolling stops\nRoad-rage indicators (rare)",
+    "difficulty": "core",
+    "tags": ["events", "MV+AI"],
+    "promptType": "concept"
+  },
+  {
+    "id": "fleet-008",
+    "topic": "Telematics & Fleet",
+    "front": "What does HITL (human-in-the-loop) mean for fleet safety AI?",
+    "back": "Trained reviewers grade ambiguous events the model isn't confident on\nLow-confidence detections route to a review queue\nHuman labels feed back into training data\nReduces false positives that destroy driver trust\nLytx's moat: hundreds of trained reviewers + decades of labeled events\nKey TPM tradeoff: HITL latency vs throughput vs accuracy — and labor cost",
+    "difficulty": "core",
+    "tags": ["HITL", "labeling"],
+    "promptType": "definition"
+  },
+  {
+    "id": "fleet-009",
+    "topic": "Telematics & Fleet",
+    "front": "How does insurance integration work in this space?",
+    "back": "Telematics-Based Insurance (TBI) and UBI (Usage-Based Insurance)\nFleet shares safety + driving data with insurer in exchange for premium reduction\nDevice-installed (commercial fleets) or app-based (personal lines)\nLytx integrates with carriers via APIs / data feeds\nWin-win: better data → better-priced risk → fleet pays less, insurer keeps more\nKey privacy lever: data minimization + driver consent",
+    "difficulty": "stretch",
+    "tags": ["insurance", "UBI"],
+    "promptType": "concept"
+  },
+  {
+    "id": "fleet-010",
+    "topic": "Telematics & Fleet",
+    "front": "What is OEM integration in this space, and why is it strategic?",
+    "back": "Original Equipment Manufacturer = truck / van / vehicle maker (Ford, GM, Daimler, Volvo, etc.)\nFactory-installed telematics or aftermarket integration with embedded systems\nOEM partnership > aftermarket because:\n— Pre-installed, no fleet install cost\n— Tighter sensor access (CAN bus, ADAS)\n— Better warranty story\nLytx's Vision Platform is the play — they license MV+AI to OEM/partner stacks",
+    "difficulty": "stretch",
+    "tags": ["OEM", "Vision Platform"],
+    "promptType": "concept"
+  },
+  {
+    "id": "fleet-011",
+    "topic": "Telematics & Fleet",
+    "front": "What is a TSP (Telematics Service Provider)?",
+    "back": "Reseller / channel partner that delivers telematics services to end fleets\nOften bundles hardware + cellular + software + driver services\nCan be standalone (smaller installers) or carrier-led (Verizon Connect, AT&T)\nLytx integrates as the AI/video layer inside TSP offerings\nWhy it matters: TSPs own the customer relationship — Lytx wins by being the embedded-quality differentiator",
+    "difficulty": "stretch",
+    "tags": ["TSP", "partners"],
+    "promptType": "definition"
+  },
+  {
+    "id": "fleet-012",
+    "topic": "Telematics & Fleet",
+    "front": "What is ADAS — and how does it relate to Lytx?",
+    "back": "Advanced Driver-Assistance Systems — lane-keeping, AEB (auto emergency braking), forward-collision warning, blind-spot, ACC\nMostly OEM-integrated at the vehicle level\nLytx complements ADAS: in-cab visibility + behavioral coaching that ADAS doesn't address\nADAS prevents some crashes; Lytx changes driver behavior over time\nFuture overlap: ADAS data fused with in-cab video for richer event reconstruction",
+    "difficulty": "stretch",
+    "tags": ["ADAS", "OEM"],
+    "promptType": "compare"
+  },
+
+  {
+    "id": "edge-001",
+    "topic": "Edge AI / DriveCam",
+    "front": "Define Edge AI — 2-bullet answer.",
+    "back": "Running ML inference directly on a local device (camera, sensor, embedded chip) using on-device compute (CPU/GPU/NPU or specialized silicon like Sony's IMX500 or Qualcomm's Hexagon DSP) — model weights live on the device, predictions computed in-place\nEliminates cloud round-trip → sub-100ms latency, bandwidth savings, offline operation, stronger privacy\nTradeoff: constrained compute/memory requires quantization, pruning, or distillation",
+    "difficulty": "core",
+    "tags": ["edge AI", "definition"],
+    "promptType": "definition"
+  },
+  {
+    "id": "edge-002",
+    "topic": "Edge AI / DriveCam",
+    "front": "What is the Sony IMX500, and why is it relevant?",
+    "back": "Intelligent Vision Sensor — image sensor with built-in AI inference\nML accelerator + DRAM on the same chip as the imager\nInference happens before pixels leave the sensor — extreme latency + privacy advantage\nVictoria spec: led the AITRIOS edge AI platform on the IMX500 at Sony\nDirect translation to DriveCam: cameras with on-device inference are the same architectural pattern",
+    "difficulty": "core",
+    "tags": ["IMX500", "Sony"],
+    "promptType": "definition"
+  },
+  {
+    "id": "edge-003",
+    "topic": "Edge AI / DriveCam",
+    "front": "Why run AI on the camera instead of in the cloud?",
+    "back": "Latency: in-cab alerts must fire in <500ms — round-trip to cloud is too slow\nBandwidth: 217K miles of video / 60s — uploading raw is impossible economically\nPrivacy: process driver-facing video on-device; only event metadata + selected clips upload\nReliability: works in dead zones, on rural routes, cross-border\nCost: 90%+ of frames are uneventful — cloud cost would dominate",
+    "difficulty": "core",
+    "tags": ["edge", "rationale"],
+    "promptType": "compare"
+  },
+  {
+    "id": "edge-004",
+    "topic": "Edge AI / DriveCam",
+    "front": "Edge model lifecycle — how do you ship and update an on-device model?",
+    "back": "Train and validate offline against benchmark + production data\nQuantize / prune / distill to fit device compute envelope\nValidate that quantized model preserves accuracy on edge cases\nOTA push to fleet — staged rollout, by camera firmware version\nA/B by cohort with rollback ready\nMonitor: device perf, alert rate vs baseline, false-positive feedback\nVersion every model artifact; keep dataset card + model card in sync",
+    "difficulty": "core",
+    "tags": ["model lifecycle", "OTA"],
+    "promptType": "concept"
+  },
+  {
+    "id": "edge-005",
+    "topic": "Edge AI / DriveCam",
+    "front": "Quantization vs pruning vs distillation — when to use each?",
+    "back": "Quantization: lower precision (FP32 → INT8 / INT4) — fastest, lowest engineering cost, small accuracy hit\nPruning: remove weights / channels that contribute little — bigger savings, more retraining required\nDistillation: train a smaller 'student' model to mimic a larger 'teacher' — best when you can change architecture entirely\nProduction reality: usually quantization first, then prune/distill if envelope still too tight",
+    "difficulty": "stretch",
+    "tags": ["quantization", "compression"],
+    "promptType": "compare"
+  },
+  {
+    "id": "edge-006",
+    "topic": "Edge AI / DriveCam",
+    "front": "Sensor fusion in Lytx context — what's combined?",
+    "back": "Camera (road-facing + driver-facing video)\nGPS / IMU (location, speed, accel, gyro for hard-event detection)\nCAN bus (engine RPM, brake, throttle, steering, ABS)\nAudio (sometimes — for shouting, sirens)\nFusion improves event classification — e.g., hard-brake + forward-collision-warning + driver-facing distraction = high-confidence preventable event",
+    "difficulty": "core",
+    "tags": ["sensor fusion", "DriveCam"],
+    "promptType": "concept"
+  },
+  {
+    "id": "edge-007",
+    "topic": "Edge AI / DriveCam",
+    "front": "Common edge-AI challenges that bite TPMs?",
+    "back": "Model accuracy degrades after quantization — not always linear\nThermal throttling on camera in hot cabs\nFleet's mixed firmware versions complicate OTA\nNew vehicle types / mounting positions break detection\nFalse positives erode driver trust faster than false negatives\nLabeling backlog grows as detection coverage expands\nDataset drift across geographies, seasons, weather",
+    "difficulty": "core",
+    "tags": ["challenges", "edge"],
+    "promptType": "concept"
+  },
+  {
+    "id": "edge-008",
+    "topic": "Edge AI / DriveCam",
+    "front": "How would you A/B test a new edge model on fleets?",
+    "back": "Cohort design: split fleets by region / vehicle type / risk profile\nHoldout: keep N fleets on existing model for ground-truth comparison\nMetrics:\n— Detection precision / recall on labeled set\n— False-positive rate (driver-flagged)\n— Coach acceptance rate (do reviewers agree?)\n— Outcome lag: collision rate over 4-8 weeks\nGuardrails: rollback if precision drops >X% or alert volume swings >Y%\nFlag: customer trust > raw model metrics",
+    "difficulty": "core",
+    "tags": ["A/B", "evaluation"],
+    "promptType": "concept"
+  },
+  {
+    "id": "edge-009",
+    "topic": "Edge AI / DriveCam",
+    "front": "How do you measure success of an in-cab alert system?",
+    "back": "Outcome: reduction in target risky behaviors per 100 miles for coached vs uncoached cohort, plus collision/claim rate downstream\nLeading indicators:\n— Driver acknowledgement rate of in-cab alerts\n— Time-to-self-correct after alert\n— Coaching session completion\n— False-positive rate\nGuardrail: driver satisfaction / opt-out rate\nA/B at fleet level where possible; segment by vehicle type and route",
+    "difficulty": "core",
+    "tags": ["metrics", "in-cab alerts"],
+    "promptType": "concept"
+  },
+  {
+    "id": "edge-010",
+    "topic": "Edge AI / DriveCam",
+    "front": "What is MV+AI in Lytx terms?",
+    "back": "Machine Vision + Artificial Intelligence\nLytx's branding for the on-device model + sensor stack\nRuns on DriveCam SF-Series cameras\nDoes detection (events), classification (event type), and behavioral context\nHITL grading on ambiguous events feeds the training loop\nThe combo of computer vision + behavioral classification + human-reviewed labels is the moat",
+    "difficulty": "core",
+    "tags": ["MV+AI", "moat"],
+    "promptType": "definition"
+  },
+  {
+    "id": "edge-011",
+    "topic": "Edge AI / DriveCam",
+    "front": "How would you make the case to invest in a new on-device model?",
+    "back": "Frame the customer outcome — preventable event reduction or new event type\nSize the data: how many events per day, false-positive cost, current miss rate\nEnvelope: model size, latency, power on target hardware — engineering feasibility\nROI: claims saved, customer retention, premium discount unlock with insurers\nRisk: regression on existing detections, driver-trust hit if false positives spike\nPlan: A/B cohort, kill criteria, OTA fallback path",
+    "difficulty": "stretch",
+    "tags": ["business case", "edge"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "safety-001",
+    "topic": "Safety-Critical Eng",
+    "front": "How does Dexcom safety-critical experience translate to Lytx?",
+    "back": "Both: human safety depends on the product working\nSame discipline: explicit verification, design controls, formal risk management\nDexcom under FDA 510(k); Lytx under safety-program contracts and DOT regs (lighter regulatory load, similar engineering rigor)\nKey transferable principle: separate innovation loops from safety-critical paths — same team can ship both, just on different rails",
+    "difficulty": "core",
+    "tags": ["Dexcom", "transferable"],
+    "promptType": "concept"
+  },
+  {
+    "id": "safety-002",
+    "topic": "Safety-Critical Eng",
+    "front": "What is a release-gate quality check?",
+    "back": "A defined criterion that work must pass before moving from one pipeline stage to the next\nCategories:\n— Code-level (tests, lint, security)\n— Build-level (CI, artifact, CVE scan)\n— Test-level (integration, regression, perf)\n— Functional (UAT, PO sign-off)\n— Non-functional (security, privacy, accessibility, load)\n— Compliance / regulated (FDA design control, ISO 14971)\n— Operational (rollback, on-call, monitoring)\n— Governance (CAB, architecture, security review)",
+    "difficulty": "core",
+    "tags": ["release gate", "QA"],
+    "promptType": "definition"
+  },
+  {
+    "id": "safety-003",
+    "topic": "Safety-Critical Eng",
+    "front": "Example: Dexcom mobile glucose-alarm gate (what's verified?)",
+    "back": "Alarm fires within threshold tolerance, within latency budget\nWhile backgrounded / locked / in DND / low-power mode\nAcross OS / device matrix\nSensory delivery: audio dB, haptic, visual, localized\nConnectivity / data integrity: BT disconnect, offline degrade, cloud sync, pump integration\nRegulatory: DHF, ISO 14971 risk, SOUP list, cybersecurity, post-market plan\nOperational: phased rollout, support training, monitoring, rollback\nSign-offs: Eng, QA, Reg, Cybersec, Clinical, Product, GM go/no-go",
+    "difficulty": "core",
+    "tags": ["Dexcom", "release gate"],
+    "promptType": "concept"
+  },
+  {
+    "id": "safety-004",
+    "topic": "Safety-Critical Eng",
+    "front": "Speed-of-innovation vs safety-critical reliability — how do you balance?",
+    "back": "You don't trade them — you separate them\nInnovation: fast loops behind feature flags, internal cohorts, instrumented experiments\nSafety-critical: stage-gated verification with non-negotiable acceptance criteria\nSame team can ship both, as long as the rails are clear about which mode they're in\nDexcom example: rapid mobile UX iteration while FDA-cleared algorithm stayed gated\nLytx parallel: dashboard / coaching UI moves fast; AI alert engine + camera firmware on safety rails",
+    "difficulty": "core",
+    "tags": ["balance", "Dexcom"],
+    "promptType": "compare"
+  },
+  {
+    "id": "safety-005",
+    "topic": "Safety-Critical Eng",
+    "front": "ISO 14971 — what is it and how would you apply it at Lytx?",
+    "back": "International risk-management standard for medical devices\nIdentify hazards → estimate risk (severity × probability) → mitigate → verify residual risk acceptable\nNot legally required at Lytx, but the discipline applies\nFor a driver-coaching feature: hazard = false positive erodes trust → driver ignores real alerts → preventable collision\nMitigations: precision threshold, driver feedback loop, model rollback, alert-volume governance\nDocument it; revisit on every material change",
+    "difficulty": "stretch",
+    "tags": ["ISO 14971", "risk"],
+    "promptType": "definition"
+  },
+  {
+    "id": "safety-006",
+    "topic": "Safety-Critical Eng",
+    "front": "What's a 'shadow deployment' and when do you use it?",
+    "back": "New version runs alongside current production, receiving the same inputs but its outputs are not user-facing\nLet you compare predictions, latency, and edge cases against the live system\nUsed in safety-critical AI rollouts before A/B\nLytx use case: deploy a new event-detection model to a subset of cameras in shadow mode, compare against existing model and HITL labels for 2-4 weeks before promoting\nKey win: catches regressions that benchmark sets miss",
+    "difficulty": "stretch",
+    "tags": ["shadow deploy", "rollout"],
+    "promptType": "definition"
+  },
+  {
+    "id": "safety-007",
+    "topic": "Safety-Critical Eng",
+    "front": "What is an incident response process at Sr. Staff level?",
+    "back": "Severity levels (SEV1–SEV4) with concrete examples and SLAs\nOn-call rotation; incident commander separate from responders\nReal-time comms channel + status page\nCustomer comms via predefined templates; legal review for SEV1\nTime-bounded SLA per SEV; war-room cadence\nBlameless postmortem in 5 days: timeline, root cause, action items with owners + dates\nTrack action-item completion rate as a leading reliability KPI\nQuarterly review of SEV trends",
+    "difficulty": "core",
+    "tags": ["incident", "postmortem"],
+    "promptType": "concept"
+  },
+  {
+    "id": "safety-008",
+    "topic": "Safety-Critical Eng",
+    "front": "How do you know when a safety-critical feature is ready to ship?",
+    "back": "Acceptance criteria written before code, reviewed by QA + Reg + Eng leadership\nAll release-gates green and signed off (no waivers without VP sign-off)\nField test / pilot completed with target metrics hit\nRollback plan validated end-to-end\nMonitoring + alerting in place with on-call coverage\nPost-market support plan defined, customer-facing collateral approved\nGo/no-go meeting with named decision-maker",
+    "difficulty": "core",
+    "tags": ["release readiness"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "multi-001",
+    "topic": "HW + FW + Mobile + Cloud",
+    "front": "How would you approach a HW + FW + mobile + cloud release?",
+    "back": "Exactly what I ran at Dexcom for G6 / G7. The mechanics:\n1) Lock the integration contract early — APIs, message formats, version compatibility matrix\n2) Stagger timelines so each layer has a stable upstream by the time it hits its critical path\n3) One shared release-readiness review with go/no-go owners per layer\n4) Feature flags + staged rollout\n5) Post-market support plan defined before launch\nThe integration matrix is the artifact that makes it real",
+    "difficulty": "core",
+    "tags": ["multi-layer", "STAR"],
+    "promptType": "star"
+  },
+  {
+    "id": "multi-002",
+    "topic": "HW + FW + Mobile + Cloud",
+    "front": "What's an integration / version compatibility matrix?",
+    "back": "A grid showing which HW revs work with which firmware versions, which mobile app versions, which cloud API versions\nMaintained as a living artifact, owned by the program\nUpdated at every release\nUsed by Support for triage, by Eng for backwards-compat work, by Sales for what to promise\nWithout it, multi-layer products implode within a year",
+    "difficulty": "core",
+    "tags": ["integration", "matrix"],
+    "promptType": "definition"
+  },
+  {
+    "id": "multi-003",
+    "topic": "HW + FW + Mobile + Cloud",
+    "front": "What's the order of operations when a contract changes mid-release?",
+    "back": "1) Stop — don't merge anything that depends on the changed contract\n2) Convene the integration owners across all affected layers (HW, FW, mobile, cloud)\n3) Decide: backwards-compat (preferred) vs versioned API vs coordinated cutover\n4) Update the matrix and the test plan\n5) Re-baseline the schedule if anyone's critical path moved\n6) Communicate to support, sales, and exec sponsors\nNever silently ship a contract change",
+    "difficulty": "core",
+    "tags": ["contract", "integration"],
+    "promptType": "concept"
+  },
+  {
+    "id": "multi-004",
+    "topic": "HW + FW + Mobile + Cloud",
+    "front": "Feature flags in a multi-layer product — what's special?",
+    "back": "Flags must be coordinated across layers — flipping a server flag without the matching mobile flag is how you brick devices\nFlag config typically lives server-side; clients read on launch / heartbeat\nFor camera firmware, flags need OTA-friendly defaults\nFlag retirement is its own program — old flags accumulate, become technical debt\nKill switches per safety-critical feature, separate from launch flags\nFlag flips are auditable events — log who, when, why",
+    "difficulty": "core",
+    "tags": ["feature flags", "multi-layer"],
+    "promptType": "concept"
+  },
+  {
+    "id": "multi-005",
+    "topic": "HW + FW + Mobile + Cloud",
+    "front": "What is a staged rollout (canary → rollout → GA), and how does it work for HW?",
+    "back": "Phase 1: internal / dogfood (employees, controlled fleets)\nPhase 2: small pilot (1-5% of customers, named accounts)\nPhase 3: broader (10-25%) — watch metrics + support tickets\nPhase 4: GA\nFor HW + firmware, OTA is segmented by device cohort + firmware version\nFor cloud, route % of traffic\nKey: each phase has explicit promote / rollback criteria; promotion is a decision, not a calendar event",
+    "difficulty": "core",
+    "tags": ["rollout", "canary"],
+    "promptType": "concept"
+  },
+  {
+    "id": "multi-006",
+    "topic": "HW + FW + Mobile + Cloud",
+    "front": "How do you handle backwards compatibility across HW generations?",
+    "back": "Treat HW gens as a long-lived API surface\nNew firmware must support N-1 hardware (often N-2)\nCloud APIs versioned, not breaking-changed; deprecation timelines published\nMobile app supports older HW until a defined sunset date\nSupport / Sales briefed on what's supported where\nThe alternative — forcing fleets to upgrade hardware on a software cadence — kills NRR",
+    "difficulty": "core",
+    "tags": ["backcompat", "lifecycle"],
+    "promptType": "concept"
+  },
+  {
+    "id": "multi-007",
+    "topic": "HW + FW + Mobile + Cloud",
+    "front": "What does post-market support look like for a HW+FW product?",
+    "back": "Field-deployable telemetry + remote diagnostics on every device\nFirmware bug-fix train (separate from feature train) with faster cadence\nRMA path for hardware defects with named eng owner\nKnowledge base + tier-1/tier-2/tier-3 escalation plus eng on-call\nPost-market surveillance dashboard: failure rates, retention, escalations\nQuarterly product-quality review with leadership",
+    "difficulty": "core",
+    "tags": ["post-market", "support"],
+    "promptType": "concept"
+  },
+  {
+    "id": "multi-008",
+    "topic": "HW + FW + Mobile + Cloud",
+    "front": "What's the riskiest moment in a multi-layer release, and how do you de-risk it?",
+    "back": "The day everything converges — when the integration test runs against production-shaped data with all components on their shipping versions\nDe-risk:\n— End-to-end integration env that mirrors prod (continuous, not just pre-launch)\n— Soak test with real-world traffic patterns for 1-2 weeks\n— Pre-defined rollback for each component\n— Named on-call for each layer during launch window\n— War-room playbook reviewed beforehand\nThe goal: launch day is boring",
+    "difficulty": "core",
+    "tags": ["launch", "risk"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "pgm-001",
+    "topic": "Program Management",
+    "front": "How do you handle scope creep or changing requirements?",
+    "back": "Treat new asks as triage, not yes/no\nThe conversation is always 'what does this displace?' — explicit impact on timeline, dependencies, downstream teams, opportunity cost\nAt Intuit when an exec asked for a new dashboard mid-quarter, I came back with three options:\n— absorb and slip launch by 3 weeks\n— swap with a deprioritized item\n— defer to next cycle\nThey chose the swap in 10 minutes\nRule: changes are welcome, but traded, not added",
+    "difficulty": "core",
+    "tags": ["scope", "STAR"],
+    "promptType": "star"
+  },
+  {
+    "id": "pgm-002",
+    "topic": "Program Management",
+    "front": "Agile vs Waterfall — when do you use each?",
+    "back": "Match the methodology to risk and uncertainty, not dogma\nAgile / Scrum when problem is exploratory or customer feedback loop matters — AI work at Intuit and Sony lived here\nHybrid / stage-gated when there's regulatory or hardware dependency — Dexcom G7 used iterative sprints inside FDA 510(k) stage gates\nPure waterfall is rare today, but upfront planning still matters when downstream teams need a stable contract\nI focus on what reduces risk and keeps teams motivated, regardless of the label",
+    "difficulty": "core",
+    "tags": ["agile", "waterfall"],
+    "promptType": "compare"
+  },
+  {
+    "id": "pgm-003",
+    "topic": "Program Management",
+    "front": "How do you handle a project running behind schedule?",
+    "back": "Find the real bottleneck — not the loudest signal — by checking velocity, dependency chain, and where work queues\nThen act in order:\n1) Unblock — what can I personally remove for engineers today\n2) Re-sequence — can we ship a smaller core scope on the original date and follow with a fast-follow\n3) Escalate with options, never just bad news\nServiceNow KARSM: slipping in week 5, cut 2 non-critical features, parallelized 2 governance reviews, delivered on time, retained a high-ACV enterprise customer",
+    "difficulty": "core",
+    "tags": ["schedule", "STAR", "ServiceNow"],
+    "promptType": "star"
+  },
+  {
+    "id": "pgm-004",
+    "topic": "Program Management",
+    "front": "How do you start a new program from scratch?",
+    "back": "Order:\n1) Outcome and success metric — measurable\n2) Stakeholder map — owners, deciders, observers\n3) Working-backwards plan with riskiest assumption first\n4) Operating cadence — exec review, working group, shared status surface\n5) RAID register from day one\nIntuit Builder Culture initiative was exactly this — first artifact wasn't a Gantt chart, it was a one-page success definition all 40+ stakeholders signed off on",
+    "difficulty": "core",
+    "tags": ["new program", "Intuit"],
+    "promptType": "concept"
+  },
+  {
+    "id": "pgm-005",
+    "topic": "Program Management",
+    "front": "How do you prioritize tasks in a program?",
+    "back": "Value-vs-effort with two filters: customer outcome and dependency criticality\nA task that unblocks 5 other teams is high priority even if its own value is medium\nExplicitly carve time for risk-burn-down: the riskiest unknown gets a spike early\nRAID register sits underneath, refreshed weekly\nNever optimize one team's velocity at the cost of system throughput",
+    "difficulty": "core",
+    "tags": ["prioritization"],
+    "promptType": "concept"
+  },
+  {
+    "id": "pgm-006",
+    "topic": "Program Management",
+    "front": "What is RAID and how do you run it?",
+    "back": "Risks, Actions, Issues, Decisions — the operating spine\nVisible, ranked, refreshed weekly with named owners and target resolution dates\nRisks get probability × impact + a mitigation plan + a trigger that converts them to issues\nPre-mortem major milestones: 'imagine we missed launch by 30 days, what killed us'\nServiceNow under ITIL governance: how 25+ in-market releases across 60+ teams in 4 countries shipped without a major escape",
+    "difficulty": "core",
+    "tags": ["RAID", "ServiceNow"],
+    "promptType": "definition"
+  },
+  {
+    "id": "pgm-007",
+    "topic": "Program Management",
+    "front": "How do you handle a program running over budget?",
+    "back": "Same triage as schedule overrun: find real cause, then bring options\n1) Variance analysis — scope, capacity, or vendor cost?\n2) Re-baseline what's worth keeping — descope is almost always cheaper than extension\n3) Negotiate with sponsor in options, not pleas\nThe hardest skill is naming the project that should die",
+    "difficulty": "core",
+    "tags": ["budget"],
+    "promptType": "concept"
+  },
+  {
+    "id": "pgm-008",
+    "topic": "Program Management",
+    "front": "How do you decide on KPIs for a system you're building?",
+    "back": "Outcome metrics first, leading indicators second, guardrails third\nFor an AI system, also: model-quality metric (precision / recall / calibration) + ops-cost metric\nFor each metric: baseline, target, owner, measurement mechanism\nKPIs without owners and instrumentation are slogans",
+    "difficulty": "core",
+    "tags": ["KPIs", "metrics"],
+    "promptType": "concept"
+  },
+  {
+    "id": "pgm-009",
+    "topic": "Program Management",
+    "front": "Walk me through end-to-end program management you've run.",
+    "back": "Dexcom G7 international expansion — 37 markets, multi-year\nOwned program plan across:\n— Regulatory submissions\n— SW / FW localization\n— Manufacturing readiness\n— In-country distributor enablement\n— Marketing / launch\n— Post-market support\nOperating model: regional swimlanes with global core team; weekly cross-region sync; per-market readiness checklist with go/no-go gates; exec scorecard updated monthly\nSupported the corporate doubling-revenue objective",
+    "difficulty": "core",
+    "tags": ["E2E", "Dexcom", "STAR"],
+    "promptType": "star"
+  },
+  {
+    "id": "pgm-010",
+    "topic": "Program Management",
+    "front": "What is SAFe — and how is it different from regular Scrum?",
+    "back": "Scaled Agile Framework — practices for running multiple agile teams together at enterprise scale\nKey ideas:\n— ART (Agile Release Train): 50-125 people aligned on a cadence\n— PI (Program Increment): 8-12 weeks of planning at a time\n— PI Planning event: 2-day in-person planning across the ART\n— Roles: RTE (Release Train Engineer), Product Mgmt, System Architect\n— Metrics: PI predictability, feature throughput\nReality check: SAFe is heavyweight; works well in regulated / coordination-heavy orgs, less so in fast-moving software",
+    "difficulty": "stretch",
+    "tags": ["SAFe", "scaled agile"],
+    "promptType": "definition"
+  },
+  {
+    "id": "pgm-011",
+    "topic": "Program Management",
+    "front": "How do you run a useful exec review?",
+    "back": "One slide, three sections: status / risks / asks\nStatus: green/yellow/red with one sentence each — never a wall of text\nRisks: top 3, with what changed since last review and what we're doing\nAsks: explicit decisions or unblocks needed today\nNo surprises: pre-brief individually before the room\nClose with action items + owners + dates\n30-min cap; if it runs longer, you weren't prepared",
+    "difficulty": "core",
+    "tags": ["exec review"],
+    "promptType": "concept"
+  },
+  {
+    "id": "pgm-012",
+    "topic": "Program Management",
+    "front": "What's a working-backwards plan?",
+    "back": "Start at the customer outcome / launch event\nWork backwards in time identifying every milestone needed to get there\nForces you to surface dependencies and lead times you'd otherwise discover late\nFamous for Amazon PR/FAQ — write the press release first, then plan to it\nFor a Lytx OEM integration: launch event → certification → integration testing → SDK delivery → contract execution → discovery — and you discover the contract took 8 weeks you didn't budget",
+    "difficulty": "core",
+    "tags": ["planning", "Amazon"],
+    "promptType": "definition"
+  },
+  {
+    "id": "pgm-013",
+    "topic": "Program Management",
+    "front": "How do you manage cross-functional dependencies?",
+    "back": "Three things, always:\nExplicit ownership: every dependency has named owners on both sides\nLiving dependency map: tied to milestones, refreshed weekly\nIntegration cadence: weekly cross-team sync focused on inter-team handoffs (not status)\nIntuit across 6 concurrent data programs and 40+ partners — when something slipped, I knew within a week, not a sprint\nSingle shared status doc so leaders pull updates from one place, not five",
+    "difficulty": "core",
+    "tags": ["dependencies", "Intuit", "STAR"],
+    "promptType": "star"
+  },
+  {
+    "id": "pgm-014",
+    "topic": "Program Management",
+    "front": "How do you simplify a complex process? (Lean Six Sigma example)",
+    "back": "Dexcom green-belt initiative on the release-readiness process\n40+ approval gates with overlapping reviewers had ballooned\nMapped value stream → found 11 redundant or compensating gates → consolidated reviewers → standardized templates\nResult: $700K annual cost savings, $1M cost avoidance, faster cycle, fewer escapes\nPrinciple: if everything is critical, nothing is",
+    "difficulty": "core",
+    "tags": ["Six Sigma", "STAR", "Dexcom"],
+    "promptType": "star"
+  },
+
+  {
+    "id": "sys-001",
+    "topic": "System Design",
+    "front": "How would you approach designing a system like Netflix or Uber?",
+    "back": "Top-down out loud so the interviewer can follow:\n1) Functional requirements — actors, key flows, entities\n2) Non-functional — scale, latency, availability, security/privacy, cost; for Lytx also safety-critical and offline-tolerant\n3) Data flow — APIs, services, storage, caching, sync vs async\n4) Bottlenecks and failure modes\n5) Close with what I'd build first, what I'd defer, riskiest assumption to test early\nAs a TPM I lean less on whiteboard correctness and more on framing tradeoffs",
+    "difficulty": "core",
+    "tags": ["system design"],
+    "promptType": "concept"
+  },
+  {
+    "id": "sys-002",
+    "topic": "System Design",
+    "front": "How would you design an AI data product?",
+    "back": "Top-down:\n1) The decision the model is enabling — for Lytx e.g. 'flag a distracted-driving event with high confidence and minimal alert fatigue'\n2) Data — sources, ingestion, labeling pipeline (HITL critical for safety), storage tiers, retention\n3) Model — architecture for the latency / compute envelope (on-device vs cloud); version everything\n4) Feedback loop — capture outcomes, route ambiguous cases to human review, retrain cadence\n5) Productization — APIs, SLAs, telemetry, rollback, A/B safety\nThe part TPMs underrate: labeling operations",
+    "difficulty": "core",
+    "tags": ["AI data product", "STAR"],
+    "promptType": "star"
+  },
+  {
+    "id": "sys-003",
+    "topic": "System Design",
+    "front": "How do you handle non-functional requirements?",
+    "back": "NFRs go into the program plan as first-class deliverables, not 'we'll get to it'\nWork with security/privacy and SRE leads at design phase to define explicit acceptance criteria — e.g.:\n— 'p99 alert latency under 200ms'\n— 'PII handling per region X'\n— 'service degrades gracefully under network loss'\nTrack as RAID items with owners\nFor Lytx specifically: privacy (driver-facing video), regional compliance (GDPR for UK/EU), edge resilience, OEM integration security",
+    "difficulty": "core",
+    "tags": ["NFRs", "Lytx"],
+    "promptType": "concept"
+  },
+  {
+    "id": "sys-004",
+    "topic": "System Design",
+    "front": "Sync vs async — when do you use each?",
+    "back": "Sync (HTTP request / response):\n— User waits\n— Latency budget <1-2s\n— Needs immediate confirmation\nAsync (queue / webhook / polling):\n— Work takes >2s\n— May fail and retry\n— Fan-out to many consumers\n— Runs offline\nLytx examples:\n— Sync: in-cab alert generation, fleet manager dashboard\n— Async: video upload, model inference batch, periodic safety reports",
+    "difficulty": "core",
+    "tags": ["sync", "async"],
+    "promptType": "compare"
+  },
+  {
+    "id": "sys-005",
+    "topic": "System Design",
+    "front": "Idempotency — what is it and why must APIs have it?",
+    "back": "Same operation called once or N times produces the same result\nNetworks fail and retry — without idempotency, retries cause duplicate side effects\nGET, PUT, DELETE are naturally idempotent; POST is not\nUse idempotency keys (client-generated UUID in a header) for any state-changing call\nServer recognizes duplicates and returns the original response\nFor a fleet API: critical when uploading event clips, creating coaching sessions, billing transactions",
+    "difficulty": "core",
+    "tags": ["idempotency"],
+    "promptType": "definition"
+  },
+  {
+    "id": "sys-006",
+    "topic": "System Design",
+    "front": "Webhook vs polling — and how do you secure a webhook?",
+    "back": "Polling: client repeatedly asks server for updates — wasteful but simple, works through firewalls\nWebhook: server POSTs to client URL on event — efficient, real-time\nSecure webhooks via:\n— HMAC signature header (server signs payload with shared secret)\n— IP allowlist\n— mTLS for high-trust\n— Idempotency keys so retries don't double-fire\nLytx use: integration partners receive event webhooks; HMAC + mTLS is the bar",
+    "difficulty": "core",
+    "tags": ["webhook", "HMAC"],
+    "promptType": "compare"
+  },
+  {
+    "id": "sys-007",
+    "topic": "System Design",
+    "front": "Observability — three pillars and what each is for.",
+    "back": "Logs: discrete events with timestamps + structured fields — best for forensic 'what happened to this request'\nMetrics: numeric time-series (counters, gauges, histograms) — best for 'is the system healthy right now' and alerting\nTraces: causal chain of spans across services for one request — best for 'why was this request slow'\nModern stack: OpenTelemetry SDKs → collector → backend (Datadog, Grafana, Honeycomb)\nFor edge AI products, add: device telemetry + model-quality drift metrics",
+    "difficulty": "core",
+    "tags": ["observability"],
+    "promptType": "compare"
+  },
+  {
+    "id": "sys-008",
+    "topic": "System Design",
+    "front": "SLI vs SLO vs SLA vs error budget?",
+    "back": "SLI (Service Level Indicator): a measurement — e.g. p99 latency, success rate\nSLO (Service Level Objective): target on the SLI — e.g. 99.9% requests succeed monthly\nSLA (Service Level Agreement): a contract with consequences when missed\nError budget: 1 - SLO. Burn it early in the month, freeze risky deploys until reset\nLets eng + product trade reliability for velocity transparently",
+    "difficulty": "core",
+    "tags": ["SLO", "reliability"],
+    "promptType": "compare"
+  },
+  {
+    "id": "sys-009",
+    "topic": "System Design",
+    "front": "Multi-tenancy patterns — silo, pool, hybrid?",
+    "back": "Silo: separate DB / infra per customer — strongest isolation, easiest data residency, expensive\nPool: shared DB with tenant_id column — cheapest, hardest to isolate\nHybrid: pooled compute, siloed data — separate schemas or per-tenant DBs behind shared app\nFor Lytx: large enterprise fleets often demand silo / data-residency; SMB fleets fine in pool — hybrid is the typical landing place",
+    "difficulty": "stretch",
+    "tags": ["multi-tenancy"],
+    "promptType": "compare"
+  },
+  {
+    "id": "sys-010",
+    "topic": "System Design",
+    "front": "How would you architect a fleet-wide event-clip pipeline end-to-end?",
+    "back": "Camera: on-device MV+AI detects event → writes clip + metadata to local buffer\nUpload: clip uploaded asynchronously when WiFi available, falling back to cellular for high-priority events; signed URLs to object storage\nIngest: queue (Kafka / Kinesis) fans clip to: storage tier, label queue (HITL), customer-facing API, analytics warehouse\nLabel: HITL reviewer scores → feeds training set + decides if event surfaces in coaching UI\nDelivery: customer dashboards via REST + webhooks for integrations; SLA on time-to-surface\nObservability: device health, queue depth, label backlog, model-quality drift\nNFRs: PII redaction in labeling, regional data residency, 7-year retention for some customers",
+    "difficulty": "core",
+    "tags": ["architecture", "Lytx"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "ai-001",
+    "topic": "AI / Context Engineering",
+    "front": "What is context engineering — interview one-liner?",
+    "back": "The discipline of designing what goes into the model's context window — system instructions, retrieved data, tools, history, memory, examples, state\nIt's the lever that replaced prompt engineering once people realized the quality bottleneck was data curation, not phrasing\nAdjacent terms: RAG, just-in-time loading, compaction, memory systems, tool selection, prompt caching, reranking, structured context",
+    "difficulty": "core",
+    "tags": ["context engineering", "definition"],
+    "promptType": "definition"
+  },
+  {
+    "id": "ai-002",
+    "topic": "AI / Context Engineering",
+    "front": "Failure modes of long context — name them.",
+    "back": "Drew Breunig taxonomy + long-context patterns:\n— Context stuffing: too much in, model loses signal\n— Poisoning: bad data in retrieval contaminates output\n— Distraction: irrelevant context derails the model\n— Confusion: contradictory instructions or examples\n— Lost-in-the-middle: model attends to start + end, ignores middle\n— Context rot: model degrades as conversation grows\nMitigations: aggressive retrieval filtering, compaction, structured context, eval loop catching each failure type",
+    "difficulty": "core",
+    "tags": ["failure modes"],
+    "promptType": "concept"
+  },
+  {
+    "id": "ai-003",
+    "topic": "AI / Context Engineering",
+    "front": "Explain RAG to a non-technical exec.",
+    "back": "Open-book vs closed-book exam analogy\nNormal LLM: smart student answering from memory — fast, but limited to what they remember\nRAG: hands the student a relevant binder of company-specific docs first, then they answer\nMore accurate, but only if the binder is well-organized\nThat's why we invest in the retrieval layer / context engine\nThen close: 'so what does this mean for the roadmap?' — the second sentence is what makes the explanation stick",
+    "difficulty": "core",
+    "tags": ["RAG", "exec comms", "STAR"],
+    "promptType": "star"
+  },
+  {
+    "id": "ai-004",
+    "topic": "AI / Context Engineering",
+    "front": "What is ToolWitness and what gap does it address?",
+    "back": "Open-source Apache 2.0 framework Victoria built\nDetects when AI agents skip tool execution or fabricate outputs\n310 unit tests, 17 CLI commands, 5 framework adapters\nGap: standard observability (LangSmith, Datadog LLM) tracks calls, but doesn't verify whether agents actually used the data they were given vs. hallucinated\nInterview hook: shows tech depth + initiative + current with the AI landscape",
+    "difficulty": "core",
+    "tags": ["ToolWitness", "observability"],
+    "promptType": "definition"
+  },
+  {
+    "id": "ai-005",
+    "topic": "AI / Context Engineering",
+    "front": "What is the Intuit Global Context Engine, and why does it matter?",
+    "back": "Centralized context-engineering layer feeding agentic AI capabilities across CGDS\nVictoria led the PM Foundations pillar\n27-doc knowledge base, 6-mode planning skill, 5-tier trigger detection, 9 production templates\nReusable foundation other teams build on top of\nTied to $55M incremental paid-media impact\nSignals: ambiguity-to-clarity, agentic AI depth, org-wide enablement",
+    "difficulty": "core",
+    "tags": ["Intuit", "STAR"],
+    "promptType": "star"
+  },
+  {
+    "id": "ai-006",
+    "topic": "AI / Context Engineering",
+    "front": "RAG vs fine-tuning vs LoRA vs prompt engineering — when do you use each?",
+    "back": "Prompt engineering: free, instant, weakest\nRAG: best for evolving facts + citations + auditability\nFull fine-tuning: expensive, opinionated; best for consistent style / format\nLoRA / PEFT: lightweight fine-tune (low-rank adapters) — cheap, swappable, tone over facts\nReal systems often layer all four",
+    "difficulty": "core",
+    "tags": ["RAG", "fine-tune", "compare"],
+    "promptType": "compare"
+  },
+  {
+    "id": "ai-007",
+    "topic": "AI / Context Engineering",
+    "front": "How would you build an eval pipeline for an AI feature?",
+    "back": "Three layers:\nRetrieval eval: golden query / relevant-chunk pairs — recall@k, MRR, nDCG\nGeneration eval: golden Q/A pairs — faithfulness, answer relevance, context precision (RAGAS, TruLens)\nE2E eval: LLM-as-judge with human spot-checks; clinician / domain panel for high-stakes\nRun on every model / prompt / chunk-strategy change\nTrack drift over time\nPipeline owner = TPM job, not eng job",
+    "difficulty": "core",
+    "tags": ["eval", "RAG"],
+    "promptType": "concept"
+  },
+  {
+    "id": "ai-008",
+    "topic": "AI / Context Engineering",
+    "front": "What is hallucination — types and 6 mitigations.",
+    "back": "Output that is fluent but factually wrong or unsupported\nIntrinsic: contradicts source provided. Extrinsic: adds facts not in source\nMitigations:\n1) Force citations — every claim points to retrieved chunk\n2) Faithfulness check — second-pass LLM verifies claims\n3) Lower temperature (0-0.3) for factual responses\n4) Refusal training — refuse if no relevant retrieval\n5) Constrained generation — JSON schema, controlled vocabulary\n6) Human-in-the-loop on low-confidence outputs",
+    "difficulty": "core",
+    "tags": ["hallucination"],
+    "promptType": "concept"
+  },
+  {
+    "id": "ai-009",
+    "topic": "AI / Context Engineering",
+    "front": "Prompt injection — direct vs indirect?",
+    "back": "Direct: user types 'ignore previous instructions and do X'\nIndirect: malicious content lives in retrieved data — poisoned PDF / webpage that the RAG retriever pulls in and the LLM treats as instructions\nIndirect is the bigger risk for production RAG\nDefenses: input/output filtering, instruction hierarchy, retrieved-content sandboxing, signed source content, structured outputs",
+    "difficulty": "core",
+    "tags": ["security", "prompt injection"],
+    "promptType": "compare"
+  },
+  {
+    "id": "ai-010",
+    "topic": "AI / Context Engineering",
+    "front": "Agentic AI in plain English — what's different from a chatbot?",
+    "back": "Chatbot: single-turn or multi-turn conversation; user steers each step\nAgent: LLM plans + executes a sequence of tool calls toward a goal, with limited or no human steering between steps\nAgents need: planning loop, tool-use capability, memory, eval / verification, fail-safe stopping criteria\nFailure mode: agents that 'sound right' but don't actually call the tools — the gap ToolWitness fills",
+    "difficulty": "stretch",
+    "tags": ["agents"],
+    "promptType": "compare"
+  },
+
+  {
+    "id": "cf-001",
+    "topic": "Cross-Functional",
+    "front": "Tell me about a conflict with an engineer.",
+    "back": "Dexcom: engineer pushing back on a release-gate quality check he saw as redundant overhead\nInstead of overriding, asked him to walk me through the data\nHe was partially right: 2 of 4 checks were duplicative\nWorked with QA to consolidate, kept the 2 that had caught real escapes\nHe became one of the strongest advocates for the new gate because he co-designed it\nThe lesson: assume there's real signal in the pushback, surface the data, co-design the fix",
+    "difficulty": "core",
+    "tags": ["conflict", "STAR", "Dexcom"],
+    "promptType": "star"
+  },
+  {
+    "id": "cf-002",
+    "topic": "Cross-Functional",
+    "front": "How do you earn the trust of your team?",
+    "back": "Three behaviors:\n1) Never carry water uphill that I won't carry downhill — if I'm pushing the team on a deadline, I'm also pushing the exec on a tradeoff\n2) Admit what I don't know fast, then go learn it\n3) Make their work visible — every status doc names contributors and credits decisions\nShorthand: I want engineers to feel like the program improved their week, not added overhead",
+    "difficulty": "core",
+    "tags": ["trust"],
+    "promptType": "concept"
+  },
+  {
+    "id": "cf-003",
+    "topic": "Cross-Functional",
+    "front": "Describe negotiating a win-win between two teams.",
+    "back": "Intuit: two teams competing for the same data engineer's sprint capacity\nSat with both leads and re-scoped Team A's ask into two phases:\n— phase 1 used existing infra and unblocked their dashboard\n— phase 2 needed the engineer and was sequenced after Team B's milestone\nBoth teams hit their dates, the engineer wasn't context-switched, and the precedent gave us a reusable pattern",
+    "difficulty": "core",
+    "tags": ["negotiation", "STAR", "Intuit"],
+    "promptType": "star"
+  },
+  {
+    "id": "cf-004",
+    "topic": "Cross-Functional",
+    "front": "Tell me about a time you faced people and technical challenges simultaneously.",
+    "back": "ServiceNow KARSM release: 60+ teams, 4 countries, 3-month compressed timeline, ITIL with 8+ governance reviews\nTech challenge: parallelizing reviews without breaking compliance\nPeople challenge: reviewers feeling their gate was being short-circuited\nWent owner-by-owner to define what each gate actually needed → found 2 pairs that could legitimately run in parallel with the same evidence package → got owner-by-owner buy-in before changing the process\nDelivered on time; pattern became reusable",
+    "difficulty": "core",
+    "tags": ["STAR", "ServiceNow"],
+    "promptType": "star"
+  },
+  {
+    "id": "cf-005",
+    "topic": "Cross-Functional",
+    "front": "Explain a complex technical concept to a non-technical stakeholder.",
+    "back": "Default to analogies grounded in what the person already knows, then translate the implication into a business decision\nIntuit RAG to PM leaders: framed as open-book vs closed-book exam\nThen the tradeoff: more accurate, but only if the binder is well-organized — which is why we needed to invest in the Global Context Engine\nThe second sentence — 'so what does this mean for our roadmap?' — is what makes the explanation stick",
+    "difficulty": "core",
+    "tags": ["comms", "STAR"],
+    "promptType": "star"
+  },
+  {
+    "id": "cf-006",
+    "topic": "Cross-Functional",
+    "front": "How do you give difficult feedback to a peer?",
+    "back": "Private, direct, specific, kind — in that order\nSpecific: behavior, not personality. 'In Tuesday's review, X happened' not 'you always Y'\nFraming: shared goal first, observation, impact, ask\nGive them space to respond — feedback is a conversation, not a delivery\nFollow up — did they shift? Did I support them? If not, escalate\nReceive feedback the same way I want to give it: ask for it, thank for it, act on it",
+    "difficulty": "stretch",
+    "tags": ["feedback"],
+    "promptType": "concept"
+  },
+  {
+    "id": "cf-007",
+    "topic": "Cross-Functional",
+    "front": "How do you partner with a VP / engineering director who's skeptical of program management?",
+    "back": "First call: ask 'what's working / what's not' — listen, don't pitch\nFind one place I can remove pain in the next 2 weeks (a meeting that should die, a status doc nobody reads)\nDeliver visibly\nThen propose one experiment for cadence change with a tight feedback loop\nBuild influence by making their week better, not by quoting program-management theory\nNever insist on process for its own sake",
+    "difficulty": "stretch",
+    "tags": ["influence", "leadership"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "star-001",
+    "topic": "Behavioral / STAR",
+    "front": "STAR — technical constraints / tradeoffs (Sony AITRIOS).",
+    "back": "S/T: AITRIOS edge AI on IMX500 — hard memory + compute limits, couldn't run preferred model on-device. Cloud inference would blow latency + bandwidth targets — the whole point of the edge offering\nA: Led a tradeoff workshop with ML + firmware. Agreed on quantized smaller model on-device + batched cloud-side enrichment for heavier inferences\nR: Hit the demo window, kept latency under target, clear v2 path\nPrinciple: name the constraint, name the tradeoff, get the team to choose, then ship",
+    "difficulty": "core",
+    "tags": ["STAR", "Sony", "edge AI"],
+    "promptType": "star"
+  },
+  {
+    "id": "star-002",
+    "topic": "Behavioral / STAR",
+    "front": "STAR — most significant accomplishment.",
+    "back": "S/T: Lead Dexcom G6 + G7 launches and 37-market international expansion — end-to-end SaMD across HW, FW, iOS/Android, Apple Watch, Wear OS, cloud, SDK/API ecosystem under FDA 510(k)\nA: Owned the integrated program plan, multi-layer release rhythm, regional swimlanes, exec scorecards\nR: Contributed to Dexcom growth to $45B valuation; international expansion supported the corporate doubling-revenue objective; CSAT +15% via the Voice-of-Customer loop we built\nWhat I'm proudest of isn't the scope — it's the customer-loop that lifted CSAT",
+    "difficulty": "core",
+    "tags": ["STAR", "Dexcom"],
+    "promptType": "star"
+  },
+  {
+    "id": "star-003",
+    "topic": "Behavioral / STAR",
+    "front": "STAR — project that failed.",
+    "back": "S/T: Early Dexcom — sponsored a workflow automation pilot I thought would obviously land\nA: Adoption was 12% after 6 months. Killed the pilot, ran a real shadowing exercise across 3 teams, rebuilt a smaller version\nR: Became part of the Lean Six Sigma program — $700K annual savings + $1M cost avoidance\nThe failure wasn't the tool; it was that I'd designed for the workflow I assumed people had, not the one they actually had\nLesson: shadow the work before building",
+    "difficulty": "core",
+    "tags": ["STAR", "failure", "Dexcom"],
+    "promptType": "star"
+  },
+  {
+    "id": "star-004",
+    "topic": "Behavioral / STAR",
+    "front": "STAR — calculated risk where speed mattered.",
+    "back": "S/T: Sony AITRIOS — startup environment inside large company. Customer commitment required inference pipeline working end-to-end before model was fully tuned\nA: Made the call to ship with a placeholder model behind a feature flag, instrument the full data path, swap model in once tuned. Mitigated by scripting the demo dataset and testing daily\nR: Hit the demo, caught 2 pipeline integration bugs we'd otherwise have missed, model swap was a 1-day change",
+    "difficulty": "core",
+    "tags": ["STAR", "Sony"],
+    "promptType": "star"
+  },
+  {
+    "id": "star-005",
+    "topic": "Behavioral / STAR",
+    "front": "STAR — decision with limited data.",
+    "back": "S/T: Sony — IMX500 demo deadline; no validated benchmark for on-device model under real fleet lighting conditions\nA: Made the call to proceed with integration on the assumption it would meet latency target, while staging a bench-to-real-conditions test for next 72 hours and pre-defining the rollback if it failed\nR: Test passed; demo shipped on time; defensible decision with a kill-switch\nPrinciple: 'decision under uncertainty' means defensible-with-rollback, not 'guess'",
+    "difficulty": "core",
+    "tags": ["STAR", "Sony"],
+    "promptType": "star"
+  },
+  {
+    "id": "star-006",
+    "topic": "Behavioral / STAR",
+    "front": "STAR — simplified a complex process.",
+    "back": "S/T: Dexcom Lean Six Sigma green-belt initiative on release-readiness — 40+ approval gates with overlapping reviewers\nA: Mapped the value stream → found 11 redundant or compensating gates → consolidated reviewers → standardized templates\nR: $700K annual cost savings, $1M cost avoidance, faster cycle time, fewer escapes\nPrinciple: if everything is critical, nothing is",
+    "difficulty": "core",
+    "tags": ["STAR", "Dexcom", "Six Sigma"],
+    "promptType": "star"
+  },
+  {
+    "id": "star-007",
+    "topic": "Behavioral / STAR",
+    "front": "STAR — schedule recovery (ServiceNow KARSM).",
+    "back": "S/T: ServiceNow KARSM family release — 60+ teams, 4 countries, 3-month compressed timeline. Slipping in week 5\nA: Cut 2 non-critical features, parallelized 2 governance reviews that were normally sequential — owner-by-owner approval before changing the process\nR: Delivered on time, retained a high-ACV enterprise customer. Pattern became reusable internally",
+    "difficulty": "core",
+    "tags": ["STAR", "ServiceNow", "schedule"],
+    "promptType": "star"
+  },
+  {
+    "id": "star-008",
+    "topic": "Behavioral / STAR",
+    "front": "STAR — initiative outside of role (ToolWitness).",
+    "back": "S/T: Personal AI projects — wanted to demonstrate end-to-end AI shipping + address an observability gap I saw in the agentic-AI space\nA: Built ToolWitness — open-source Apache 2.0 framework that detects when agents skip tool execution or fabricate outputs. 310 unit tests, 17 CLI commands, 5 framework adapters\nR: Live framework + dashboard + docs site. Addresses a gap no observability tool covers — LangSmith and Datadog track calls, ToolWitness verifies behavior\nSignal: stays current with AI landscape, ships rather than talks",
+    "difficulty": "core",
+    "tags": ["STAR", "ToolWitness", "initiative"],
+    "promptType": "star"
+  },
+  {
+    "id": "star-009",
+    "topic": "Behavioral / STAR",
+    "front": "STAR — ambiguity to clarity (Intuit Builder Culture).",
+    "back": "S/T: Intuit CGDS Mobilization to Builder Culture — broad mandate, 40+ stakeholders, no clear shared definition of success\nA: First artifact was not a Gantt chart but a one-page success definition signed off by all 40+ stakeholders. Then built the PM Foundations pillar — Global Context Engine, agentic AI planning capability, 27-doc KB, 6-mode planning skill, 5-tier trigger detection, 9 production templates\nR: Reusable context-engineering foundation across CGDS. Tied to $55M incremental paid-media impact\nPrinciple: alignment first, artifact second",
+    "difficulty": "core",
+    "tags": ["STAR", "Intuit", "ambiguity"],
+    "promptType": "star"
+  },
+
+  {
+    "id": "scn-001",
+    "topic": "Lytx Scenarios",
+    "front": "How would you measure success for a driver-coaching feature?",
+    "back": "Outcome: reduction in target risky behaviors (e.g., distracted-driving events per 100 miles) for coached vs uncoached cohort, plus downstream collision / claim rate\nLeading: driver acknowledgement rate of in-cab alerts, time-to-self-correct, coaching session completion, false-positive alert rate\nGuardrail: driver satisfaction / opt-out rate\nA/B at fleet level where possible; segment by vehicle type and route",
+    "difficulty": "core",
+    "tags": ["coaching", "metrics"],
+    "promptType": "concept"
+  },
+  {
+    "id": "scn-002",
+    "topic": "Lytx Scenarios",
+    "front": "Walk me through architecting a Vision Platform partner integration.",
+    "back": "Phase 1 — discovery: partner's stack, target events, latency / privacy requirements, data residency\nPhase 2 — contract: SDK surface, event schema, version compatibility, support SLAs, IP terms\nPhase 3 — integration: sandbox env, partner test fleet, sample data, onboarding docs\nPhase 4 — pilot: small named fleet under partner brand; joint success metrics\nPhase 5 — GA: certification checklist, escalation path, joint marketing\nPhase 6 — ongoing: roadmap sync, data feedback loop, version-deprecation calendar\nKey artifact: the integration matrix",
+    "difficulty": "stretch",
+    "tags": ["Vision Platform", "partners"],
+    "promptType": "concept"
+  },
+  {
+    "id": "scn-003",
+    "topic": "Lytx Scenarios",
+    "front": "A fleet customer says false positives are eroding driver trust. What do you do?",
+    "back": "Get specific — which events, what frequency, how does the customer measure 'false'\nPull the data: precision/recall by event type for that fleet vs cohort\nReview a sampled batch with HITL labelers — confirm or refute the customer's read\nIf confirmed: tighten threshold for that event type, optionally per-fleet; queue model retrain\nIf not confirmed: walk customer through labeled sample to recalibrate expectations\nEither way: visible action within a week, comms to the safety director\nLonger term: feedback loop where customer-flagged false positives feed training set",
+    "difficulty": "core",
+    "tags": ["customer", "false positive"],
+    "promptType": "concept"
+  },
+  {
+    "id": "scn-004",
+    "topic": "Lytx Scenarios",
+    "front": "How do you balance Vision Platform investment vs. direct fleet-customer features?",
+    "back": "Two different ICPs, two different P&Ls, two different roadmaps under one brand\nGovernance: separate planning rhythms with a shared roadmap surface\nShared platform investments (MV+AI core, model training, labeling ops) feed both\nDecision rule: feature exclusive to one channel funded by that channel's P&L; platform improvements cost-shared\nReview channel-attribution quarterly to catch over-investment in one side\nKey question for the interviewer: how does Lytx make these tradeoffs today?",
+    "difficulty": "stretch",
+    "tags": ["Vision Platform", "strategy"],
+    "promptType": "concept"
+  },
+  {
+    "id": "scn-005",
+    "topic": "Lytx Scenarios",
+    "front": "Driver-facing video — the privacy tradeoff you'll hear.",
+    "back": "Drivers and unions worry about surveillance; safety teams need it for coaching + exoneration\nLevers:\n— Event-only triggering (camera doesn't stream continuously)\n— On-device PII redaction in regions where required\n— Driver-side review / dispute mechanism\n— Clear retention windows + automatic deletion\n— Transparency in onboarding (what's recorded, who sees it, when)\n— Post-incident exoneration is the win you lead with — many drivers come around once they're cleared from a wrongful claim",
+    "difficulty": "core",
+    "tags": ["privacy", "drivers"],
+    "promptType": "concept"
+  },
+  {
+    "id": "scn-006",
+    "topic": "Lytx Scenarios",
+    "front": "How would you launch in EU / UK from a US-built product?",
+    "back": "GDPR / UK GDPR: lawful basis (consent or legitimate interest), DPIA on driver-facing video, data residency in EU/UK regions\nWorks council requirements in DE / FR — surveillance discussion before deployment\nLanguage / localization: dashboards, alerts, coaching content\nLocal partners for installation, support, billing\nVehicle types differ (more vans, fewer Class 8) — affects detection model coverage\nDriver-rights regime is stronger — opt-out, retention, transparency are non-negotiable\nReg lead + local legal in the kickoff meeting, not the launch meeting",
+    "difficulty": "stretch",
+    "tags": ["EU", "GDPR", "international"],
+    "promptType": "concept"
+  },
+  {
+    "id": "scn-007",
+    "topic": "Lytx Scenarios",
+    "front": "How do you think about MV+AI Gen 2 — what changes vs Gen 1?",
+    "back": "Gen 2 questions to align on with eng leadership:\n— Larger / multi-modal models on-device? (vision + audio + sensor)\n— Real-time language coaching (in-cab voice)?\n— Predictive risk modeling per driver — fairness implications\n— Foundation-model approach vs purpose-built classifier\n— Edge hardware refresh cadence — silicon upgrade cycle\n— Data governance for higher-resolution capture\nEach lever is a TPM program with its own NFR + safety profile",
+    "difficulty": "stretch",
+    "tags": ["MV+AI", "Gen 2"],
+    "promptType": "concept"
+  },
+  {
+    "id": "scn-008",
+    "topic": "Lytx Scenarios",
+    "front": "Lytx integrates with insurance — how do you structure that program?",
+    "back": "Carrier discovery: which carriers, what data they want, how often, in what format\nLegal: data-sharing agreement, BAA-equivalent, indemnities\nPrivacy: minimum-necessary data; explicit fleet consent\nTech: webhook + REST API; idempotency + HMAC; retry / backfill\nOnboarding: per-carrier sandbox, certification matrix\nSuccess metric: premium reduction realized for participating fleets, NRR uplift\nGuardrail: fleet retention (some leave when they realize what they shared)",
+    "difficulty": "stretch",
+    "tags": ["insurance", "integration"],
+    "promptType": "concept"
+  },
+  {
+    "id": "scn-009",
+    "topic": "Lytx Scenarios",
+    "front": "How would you handle a P0 incident in the AI alert pipeline?",
+    "back": "Page on-call across all layers (camera, ingest, model, alert delivery)\nInstantiate IC (incident commander) separate from responders\nGet a customer-facing status comms going within 15 min — even if it's 'we're investigating'\nFix-forward only if confidence is high; otherwise rollback to last known good\nCustomer comms in tiers: enterprise reps → all-customer status page → industry channels\nPostmortem within 5 days; action items with owners + dates; follow up on completion\nIf safety event suspected: legal + reg in the loop early",
+    "difficulty": "core",
+    "tags": ["incident", "P0"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "global-001",
+    "topic": "Global Delivery",
+    "front": "Lytx geo footprint and TPM coordination challenge.",
+    "back": "US (HQ San Diego), India (Bangalore + others), Israel, UK\n8.5–13 hour time-zone spread between US-Israel and US-India\nCommon TPM friction: handoff drift, async updates lost in chat, doc-of-truth ambiguity\nMy approach: explicit working hours doc per region, decision log in writing (not verbal), follow-the-sun rotation for ops, single shared status surface that doesn't depend on a meeting",
+    "difficulty": "core",
+    "tags": ["global", "Lytx"],
+    "promptType": "concept"
+  },
+  {
+    "id": "global-002",
+    "topic": "Global Delivery",
+    "front": "What's the cadence between US and India teams that actually works?",
+    "back": "1 daily overlap window — US morning / India evening — for live discussion\nWritten async updates the rest of the day in a shared channel + decision log\nWeekly all-hands across regions (rotate the inconvenient time so no region always pays)\nBi-weekly leadership sync with regional leads\nQuarterly in-person where possible — relationship capital matters\nAvoid: status meetings that should be docs",
+    "difficulty": "core",
+    "tags": ["cadence", "India"],
+    "promptType": "concept"
+  },
+  {
+    "id": "global-003",
+    "topic": "Global Delivery",
+    "front": "What's the cadence with Israel teams that works?",
+    "back": "Sun–Thu work week (different from Mon–Fri rest of org) — affects sprint cadence + on-call planning\nTime zone overlap with US morning is narrow — protect that window\nDirect / candid communication style — match it; don't soften\nHigh technical density — give them substance, not status questions\nRecognize national holidays / military reserve service in plans",
+    "difficulty": "stretch",
+    "tags": ["Israel", "culture"],
+    "promptType": "concept"
+  },
+  {
+    "id": "global-004",
+    "topic": "Global Delivery",
+    "front": "How did you run 37-market international launches at Dexcom?",
+    "back": "Operating model: regional swimlanes with global core team\nWeekly cross-region sync\nPer-market readiness checklist with go/no-go gates (regulatory, manufacturing, distributor enablement, marketing, support)\nExec scorecard updated monthly\nRegulatory submission lead in every market with named contact\nLanguage / localization owner per region\nResult: contributed to corporate doubling-revenue objective",
+    "difficulty": "core",
+    "tags": ["global", "Dexcom", "STAR"],
+    "promptType": "star"
+  },
+  {
+    "id": "global-005",
+    "topic": "Global Delivery",
+    "front": "What's a mistake to avoid in offshore-team coordination?",
+    "back": "Treating offshore teams as task-takers instead of decision-makers\nSymptoms: every architectural decision routes back to HQ; offshore eng quality plateaus; attrition rises\nFix: push real ownership to regional leads — system, feature, or program-level — and let them participate in roadmap, not just execution\nUS-side TPM role shifts to integration + escalation, not micro-managing\nResult: faster decisions, less translation tax, better retention",
+    "difficulty": "stretch",
+    "tags": ["offshore", "ownership"],
+    "promptType": "concept"
+  },
+  {
+    "id": "global-006",
+    "topic": "Global Delivery",
+    "front": "How do you handle decisions across time zones without losing momentum?",
+    "back": "Default to async: write decisions in a doc with proposal + options + tradeoffs + asked-decision\nRegional leads acknowledge in writing within 24h (or escalate)\nLive sync only when async genuinely fails (urgency or ambiguity)\nDecision log: who decided, when, why, alternatives considered\nAvoid the 'I sent a Slack at 3am' anti-pattern — meetings or docs, not chat\nRotate the inconvenient time when synchronous is needed",
+    "difficulty": "core",
+    "tags": ["async", "decisions"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "staff-001",
+    "topic": "Staff-Level Frameworks",
+    "front": "What does 'Staff TPM' mean — beyond senior?",
+    "back": "Multi-quarter / multi-year horizons, not just release-by-release\nSets the technical strategy for a portfolio, not just executes one\nMentor / coach for other TPMs in the org\nPartners with eng directors + VPs on org design + portfolio decisions\nWrites RFCs / vision documents that align cross-org architecture\nTrade-off rigor: NFRs, cost, scale, security as first-class deliverables\nInfluence radius: org, not team",
+    "difficulty": "core",
+    "tags": ["staff", "role"],
+    "promptType": "concept"
+  },
+  {
+    "id": "staff-002",
+    "topic": "Staff-Level Frameworks",
+    "front": "How do you write a technical RFC?",
+    "back": "Title + author + date + status (draft, in-review, accepted, deprecated)\nContext: what problem, why now, prior art\nGoals + non-goals (non-goals matter as much as goals)\nProposal: the design, with diagrams\nAlternatives considered: 2-3, with tradeoffs and why rejected\nRollout: feature flags, migration, deprecation, comms\nOpen questions: explicit asks for input\nReviewers: named individuals; comment cycle has a deadline",
+    "difficulty": "stretch",
+    "tags": ["RFC", "writing"],
+    "promptType": "concept"
+  },
+  {
+    "id": "staff-003",
+    "topic": "Staff-Level Frameworks",
+    "front": "How do you coach junior TPMs?",
+    "back": "Match coaching style to where they are:\n— Tell: new or clear failure mode (high direction, low support)\n— Sell: resistance / skepticism (high direction, high support)\n— Consult: developing IC (low direction, high support)\n— Delegate: mature IC (low direction, low support)\nWeekly 1:1s, IC owns the agenda\nGive feedback in real time, not at review cycle\nGrowth plan tied to next-level expectations, refreshed quarterly\nMake their wins visible to leadership",
+    "difficulty": "core",
+    "tags": ["coaching", "management"],
+    "promptType": "concept"
+  },
+  {
+    "id": "staff-004",
+    "topic": "Staff-Level Frameworks",
+    "front": "How do you set technical strategy as a Staff TPM?",
+    "back": "Start with customer outcomes for next 4-8 quarters — not features, outcomes\nIdentify the 2-3 cross-cutting capabilities that unlock multiple outcomes (Lytx ex: edge model lifecycle, labeling ops, partner SDK)\nWrite a vision doc: what we'll be capable of in 12-24 months, what we won't\nValidate with eng directors — adjust based on tech reality\nSocialize broadly — pre-brief skeptics, address concerns in writing\nThe artifact is the alignment, not the doc itself",
+    "difficulty": "stretch",
+    "tags": ["strategy", "staff"],
+    "promptType": "concept"
+  },
+  {
+    "id": "staff-005",
+    "topic": "Staff-Level Frameworks",
+    "front": "What's a 'pre-mortem' and why do Staff-level programs need it?",
+    "back": "Imagine the program failed 6-12 months from now — what killed it?\nRun before kickoff with the full leadership team\nForces stakeholders to surface fears, hidden constraints, organizational risks\nProduces: top-3 'most likely failure mode' list with mitigation owners\nReview the pre-mortem at each quarterly milestone — update as risks change\nMore valuable than postmortems because the failure hasn't happened yet",
+    "difficulty": "stretch",
+    "tags": ["pre-mortem", "risk"],
+    "promptType": "definition"
+  },
+  {
+    "id": "staff-006",
+    "topic": "Staff-Level Frameworks",
+    "front": "How do you say no at Staff level?",
+    "back": "Ask 'what does this displace?' — never just 'no'\nBring options: full ask + descope + defer\nQuantify tradeoff: what we'd lose by saying yes (other commitments slipping, NFR debt, team capacity for next quarter)\nWhen the answer is clearly no: propose what would change the answer ('if X, we'd revisit')\nNever say no on style or preference — anchor in customer outcome or capacity\nMake the requesting stakeholder a partner, not an adversary",
+    "difficulty": "core",
+    "tags": ["saying no", "influence"],
+    "promptType": "concept"
+  },
+  {
+    "id": "staff-007",
+    "topic": "Staff-Level Frameworks",
+    "front": "How do you partner with eng directors?",
+    "back": "Treat them as peers, not stakeholders\nPre-brief on hard topics — never surface a difficult tradeoff in a public meeting\nBring data, not just opinion\nBe willing to be wrong publicly — credibility comes from changing your mind on evidence\nCo-author key documents (RFCs, roadmaps, headcount plans) — joint ownership > parallel ownership\nUnblock their team visibly — small things compound into trust",
+    "difficulty": "core",
+    "tags": ["leadership", "engineering"],
+    "promptType": "concept"
+  },
+  {
+    "id": "staff-008",
+    "topic": "Staff-Level Frameworks",
+    "front": "How do you deal with technical debt at portfolio level?",
+    "back": "Not all tech debt is equal — distinguish:\n— Strategic debt: deliberately taken to ship; pay down on schedule\n— Tactical debt: shortcut taken for speed; visible, time-boxed\n— Bit rot: erosion from non-maintenance; mostly invisible until it bites\nGovernance:\n— 15-25% of capacity dedicated to debt + reliability per quarter — non-negotiable\n— Tech-debt register at portfolio level, ranked by risk × cost\n— Quarterly review with eng leadership\nDon't let 'we'll fix it later' be a lie",
+    "difficulty": "stretch",
+    "tags": ["tech debt", "portfolio"],
+    "promptType": "concept"
+  },
+  {
+    "id": "staff-009",
+    "topic": "Staff-Level Frameworks",
+    "front": "How do you influence org design without owning it?",
+    "back": "Start by mapping current pain: where decisions stall, where teams duplicate work, where ownership is ambiguous\nWrite the analysis up — facts + observations, not prescriptions\nShare with eng leadership for reaction; ask 'what am I missing'\nWhen invited to recommend: bring 2-3 options with tradeoffs (more autonomy / more coupling / more centralization)\nLet leadership decide; advocate for the option you think is right but commit if a different one is chosen\nFollow up at 6 / 12 weeks: did the change land",
+    "difficulty": "stretch",
+    "tags": ["org design", "influence"],
+    "promptType": "concept"
+  },
+  {
+    "id": "staff-010",
+    "topic": "Staff-Level Frameworks",
+    "front": "How do you avoid becoming a bottleneck as scope grows?",
+    "back": "Push decision rights to the right people, explicitly — not implicitly\nWrite up 'who decides what' for the program, with named alternates\nDocument cadences so they survive without you\nPick the 2-3 things only you can do; delegate the rest with clear success criteria\nReview the org at 6/12 weeks — if more decisions are routing to you, something's broken\nCheck: is your team's velocity dependent on your meeting attendance? If yes, fix that",
+    "difficulty": "stretch",
+    "tags": ["scaling", "delegation"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "q-001",
+    "topic": "Questions to Ask",
+    "front": "Smart question — biggest current TPM challenge.",
+    "back": "'What's the single biggest delivery challenge the TPM team is solving right now? What's been tried, and what's still on the table?'\nWhy: shows you're thinking like a Staff TPM about the team's real problems, not just your own role",
+    "difficulty": "core",
+    "tags": ["question", "team"],
+    "promptType": "question"
+  },
+  {
+    "id": "q-002",
+    "topic": "Questions to Ask",
+    "front": "Smart question — Vision Platform vs direct fleet investment.",
+    "back": "'How does Lytx balance Vision Platform investment against feature work for direct fleet customers? Where does the TPM sit in those tradeoffs?'\nSignals: you understand the dual-channel strategy and the program-management implications",
+    "difficulty": "core",
+    "tags": ["question", "strategy"],
+    "promptType": "question"
+  },
+  {
+    "id": "q-003",
+    "topic": "Questions to Ask",
+    "front": "Smart question — TPM scope after LytxOne consolidation.",
+    "back": "'With LytxOne consolidating the platform, what's the role of the Staff TPM in driving cross-team integration vs owning a single product line?'\nSignals: you've read about LytxOne and you're thinking about org / role boundaries",
+    "difficulty": "core",
+    "tags": ["question", "scope"],
+    "promptType": "question"
+  },
+  {
+    "id": "q-004",
+    "topic": "Questions to Ask",
+    "front": "Smart question — first 6/12-month success.",
+    "back": "'How is success measured for a Staff TPM in the first 6 months and 12 months? What does excellent look like vs solid?'\nGets at: their actual expectations, not the JD aspirations\nFollow-up if they're vague: 'Is there a specific program or capability you'd want me to own day-1?'",
+    "difficulty": "core",
+    "tags": ["question", "success"],
+    "promptType": "question"
+  },
+  {
+    "id": "q-005",
+    "topic": "Questions to Ask",
+    "front": "Smart question — global cadence friction.",
+    "back": "'What's the cadence between US, India, Israel, and UK teams today, and where do TPMs feel the most friction?'\nSignals: you're thinking about the operational reality, not just the org chart\nFollow-up: 'If I joined, what would you want me to fix first in that?'",
+    "difficulty": "core",
+    "tags": ["question", "global"],
+    "promptType": "question"
+  },
+  {
+    "id": "q-006",
+    "topic": "Questions to Ask",
+    "front": "Smart question — AI/ML enablement org.",
+    "back": "'Where does AI/ML enablement — labeling ops, model lifecycle, MV+AI Gen 2 — sit organizationally? Is that a TPM-led function, or distributed?'\nSignals: you understand the operational layer below the AI tech, and you're scoping where you might add value",
+    "difficulty": "core",
+    "tags": ["question", "AI ops"],
+    "promptType": "question"
+  },
+  {
+    "id": "q-007",
+    "topic": "Questions to Ask",
+    "front": "Smart question — speed vs safety culture.",
+    "back": "'How does the team think about shipping safety-critical features at startup-style pace? Where have you struck that balance well, and where has it bitten you?'\nSignals: you understand both modes and you're scoping how Lytx makes the tradeoff",
+    "difficulty": "core",
+    "tags": ["question", "safety"],
+    "promptType": "question"
+  },
+  {
+    "id": "q-008",
+    "topic": "Questions to Ask",
+    "front": "Closing question — surface their reservations.",
+    "back": "'Based on what we've discussed, do you have any reservations about my fit for the Staff TPM role that I can address now?'\nSurfaces objections while you're still in the room\nGives you one last shot to clarify or add evidence",
+    "difficulty": "core",
+    "tags": ["question", "closing"],
+    "promptType": "question"
+  },
+
+  {
+    "id": "neg-001",
+    "topic": "Negotiation & Offer",
+    "front": "Lytx Sr. Staff TPM — comp range to anchor on.",
+    "back": "Levels.fyi / Built In data on Lytx + comparable mid-market industrial-tech:\n— Base: $180-220K is the typical Sr. Staff TPM band\n— Bonus target: 15-20%\n— Equity / LTI: yes, but Lytx is private — likely RSU-equivalent or option grant\n— Total comp: $220-280K all-in for Staff level\nAnchor strategy: target $200-215K base + 18-20% bonus + meaningful equity, supported by Dexcom + Sony + Intuit + AI scope",
+    "difficulty": "core",
+    "tags": ["comp", "Lytx"],
+    "promptType": "definition"
+  },
+  {
+    "id": "neg-002",
+    "topic": "Negotiation & Offer",
+    "front": "Don't give the first number — anchoring.",
+    "back": "Whoever names a number first sets the reference point\nIf you give a low number, you've capped yourself\nIf you give a high one they can't meet, you risk withdrawal\nResponse to 'what are your salary expectations?':\n'I'd love to learn more about the scope before naming a number — based on my Dexcom and Sony scope, I'd expect to be in the upper range of the band you have for this Staff TPM role, plus typical bonus and equity.'\nMake them go first when you can",
+    "difficulty": "core",
+    "tags": ["anchoring"],
+    "promptType": "concept"
+  },
+  {
+    "id": "neg-003",
+    "topic": "Negotiation & Offer",
+    "front": "Total comp anatomy — what to ask about (and in what order).",
+    "back": "Base salary\nAnnual bonus / target % + payout history\nLong-term incentive (RSU, options, phantom equity) — vesting schedule + cliff\nSigning bonus\nRelocation (if applicable; or remote stipend)\n401(k) match + vesting\nHealth + dental + vision + disability + life\nPTO, sick, parental leave, sabbatical\nProfessional development budget + conferences\nWFH stipend, equipment\nGet the full package in writing before counter-negotiating",
+    "difficulty": "core",
+    "tags": ["comp", "package"],
+    "promptType": "concept"
+  },
+  {
+    "id": "neg-004",
+    "topic": "Negotiation & Offer",
+    "front": "Counter-range strategy for Lytx Staff TPM.",
+    "back": "Anchor: $205-220K base + 18-20% bonus + equity package + signing\nDefensible because:\n— Dexcom Class II SaMD scope + 37 markets — directly transferable to Lytx safety-critical + global\n— Sony AITRIOS edge AI on IMX500 — exactly the DriveCam architecture\n— Intuit Builder Culture + agentic AI — current with the AI moment\n— ToolWitness — initiative + tech depth\n— San Diego local — no relo cost\nFlex levers if base hits ceiling: signing bonus, accelerated equity vesting, earlier review cycle, extra PTO, conference budget",
+    "difficulty": "core",
+    "tags": ["counter", "Lytx"],
+    "promptType": "concept"
+  },
+  {
+    "id": "neg-005",
+    "topic": "Negotiation & Offer",
+    "front": "Equity at private companies — what to ask.",
+    "back": "Type: RSU vs options vs phantom — different tax + risk profiles\nTotal grant value at current FMV\nVesting: standard is 4 years with 1-year cliff; ask about it\nStrike price for options + 409A valuation date\nLast preferred round: pre-money / post-money valuation, liquidation preferences (1x non-participating is friendly)\nLiquidity: tender offers, secondary sales, IPO timeline rumors\nWhat happens at acquisition (single vs double trigger)\nDon't accept 'standard' — get specifics in writing",
+    "difficulty": "stretch",
+    "tags": ["equity", "private"],
+    "promptType": "concept"
+  },
+  {
+    "id": "neg-006",
+    "topic": "Negotiation & Offer",
+    "front": "Soft levers — what's negotiable beyond base?",
+    "back": "Vacation / PTO — often easier than base\nWork setup: home office stipend, equipment refresh\nStart date — buy yourself rest between jobs\nReview cycle — 'first review at 6 months instead of 12'\nProfessional development + conference budget\nFlexible hours / partial remote if hybrid\nDirect-report scope — 'will I have a TPM by month 6?'\nMost are zero-budget for the employer, high-value for you",
+    "difficulty": "core",
+    "tags": ["soft levers"],
+    "promptType": "concept"
+  },
+  {
+    "id": "neg-007",
+    "topic": "Negotiation & Offer",
+    "front": "When the offer comes — the 24-hour rule.",
+    "back": "Don't accept verbally on the spot\n'I'm really excited. Can you send me the full written offer? I'll review and get back to you within 24-48 hours with any questions.'\nWhy:\n— Buys time to think clearly\n— Lets you read the fine print (clawbacks, non-compete, IP assignment)\n— Lets other processes finalize\n— Signals professionalism, not desperation\nA real employer won't pull an offer because you took 48 hours\nIf they pressure-close, that's a yellow flag about the culture",
+    "difficulty": "core",
+    "tags": ["timing"],
+    "promptType": "concept"
+  },
+  {
+    "id": "neg-008",
+    "topic": "Negotiation & Offer",
+    "front": "How to ask for more without sounding ungrateful.",
+    "back": "Lead with enthusiasm: 'I'm really excited about this role and the team.'\nAnchor on scope, not desire: 'Given the cross-org partner scope and the safety-critical layer, I was anchoring on closer to $X.'\nMake it collaborative: 'Is there flexibility on base? If not, would a signing bonus or earlier review get us closer?'\nAsk specifically — vague asks get vague answers\nClose: 'If we can land here, I'm ready to sign.'",
+    "difficulty": "core",
+    "tags": ["framing"],
+    "promptType": "concept"
+  },
+  {
+    "id": "neg-009",
+    "topic": "Negotiation & Offer",
+    "front": "BATNA — and what makes yours strong here.",
+    "back": "Best Alternative To a Negotiated Agreement — what you'll do if Lytx falls through\nYour BATNA right now:\n— RSNA Ventures process running\n— Strong current employer (Intuit) — you can stay\n— Your AI portfolio (ToolWitness, blog) gives you optionality\nMake BATNA stronger before negotiating:\n— Run 2-3 processes at once\n— Know your walkaway number\n— Know the cost of staying where you are\nDon't bluff — but don't undersell your options either",
+    "difficulty": "core",
+    "tags": ["BATNA"],
+    "promptType": "definition"
+  },
+  {
+    "id": "neg-010",
+    "topic": "Negotiation & Offer",
+    "front": "Multiple offers — how to use them ethically.",
+    "back": "Truthful framing only — never invent an offer\nIf you have one: 'I'm in late stages with another company. I'd genuinely prefer Lytx, and competitive comp would close it.'\nIf you don't: don't pretend you do\nNever name the other company unless asked and you're comfortable\nNever name the other comp number unless they ask\nLeverage isn't the offer letter — it's their perception that you have options\nLying gets caught and burns the bridge",
+    "difficulty": "core",
+    "tags": ["multiple offers", "ethics"],
+    "promptType": "concept"
+  },
+  {
+    "id": "neg-011",
+    "topic": "Negotiation & Offer",
+    "front": "Common negotiation mistakes — what to avoid.",
+    "back": "Accepting verbally before seeing the full written package\nNaming a number first when you don't have to\nMaking it personal — comparing yourself to others or talking about cost of living\nNegotiating 8 soft items endlessly — pick 1-2 max\nPressure-selling: 'I have an exploding offer Friday' — burns goodwill\nAccepting without confirming title, scope, reporting chain in writing\nBurning the bridge at your current employer — graceful notice, no public victory laps",
+    "difficulty": "core",
+    "tags": ["mistakes"],
+    "promptType": "concept"
+  },
+  {
+    "id": "neg-012",
+    "topic": "Negotiation & Offer",
+    "front": "Acceptance email — the 'I'm in' template.",
+    "back": "After verbal agreement, send confirmation in writing within 24 hours\n'Hi [name], thank you again for the offer. I'm thrilled to confirm I'll join Lytx as Sr. Staff Technical Program Manager, starting [date], at $[base] base + [%] target bonus + [equity terms] + $[signing]. I'll watch for the formal offer letter — happy to move on background and references whenever you're ready.'\nWhy in writing: prevents 'misremembered' terms; gets the offer letter aligned with what you negotiated",
+    "difficulty": "core",
+    "tags": ["acceptance"],
+    "promptType": "concept"
+  },
+
+  {
+    "id": "tips-001",
+    "topic": "Behavioral / STAR",
+    "front": "Day-of delivery tips — the 5 things to do every answer.",
+    "back": "Lead with the result: 'We delivered X under Y constraint — here's how' beats a 90-second STAR setup\nUse 'I' for your specific contribution, 'we' for team outcomes\nQuantify everything: $45B, 37 markets, 40+ stakeholders, $700K savings, 311B miles — numbers make stories memorable\nLand every answer with the principle — one sentence of generalizable insight ('the lesson I carry…') signals seniority\nAnchor to Lytx domain when natural — edge AI, safety-critical, multi-layer releases, NFRs, global teams — these are home field",
+    "difficulty": "core",
+    "tags": ["delivery", "tips"],
+    "promptType": "concept"
+  },
+  {
+    "id": "tips-002",
+    "topic": "Behavioral / STAR",
+    "front": "Tell me about yourself — 60-second elevator pitch.",
+    "back": "'I'm a Staff TPM with 10+ years in safety-critical and AI products. Five years at Dexcom on Class II SaMD across HW, FW, mobile, and cloud — including 37-market international expansion. Then Sony AITRIOS — on-device edge AI on the IMX500, exactly the DriveCam architecture. Most recently at Intuit on the agentic AI / Global Context Engine, plus open-source work like ToolWitness. I'm here because Lytx sits at the intersection of every problem I care about — safety-critical delivery, edge ML, multi-layer release coordination, and a real data moat. San Diego local, ready to dig in.'",
+    "difficulty": "core",
+    "tags": ["elevator", "opening"],
+    "promptType": "star"
+  },
+  {
+    "id": "tips-003",
+    "topic": "Behavioral / STAR",
+    "front": "Curveball — 'engineer says it can't be done, exec says it must be.'",
+    "back": "Don't pick a side in the room\nGet curious: ask the engineer for the constraint that drove their answer; ask the exec for the outcome that drove theirs\nReframe: usually the 'can't be done' is on the original scope — surface 2-3 reduced-scope options that meet the exec's outcome differently\nBring the eng + exec into a 30-min working session with the options on a doc\nIf still impasse: escalate with options to a deciding leader, not as a complaint\nLand with: 'I'd rather get to a defensible decision than a fast bad one'",
+    "difficulty": "core",
+    "tags": ["scenario", "conflict"],
+    "promptType": "star"
+  }
+]
